@@ -1,0 +1,7 @@
+* [KanBan Board](https://huboard.com/leonarduk/clearcheckbookapi)
+* [CI Build server](https://travis-ci.org/leonarduk/clearcheckbookapi)
+* [Code reviews](https://reviewable.io/reviews/leonarduk/clearcheckbookapi#-)
+* [Test Code Coverage](https://codecov.io/gh/leonarduk/clearcheckbookapi)
+* [Technical Debt](https://www.codacy.com/app/github_65/clearcheckbookapi/dashboard)
+* [Sona Type](https://oss.sonatype.org/content/groups/public/com/leonarduk/)
+* [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cleonarduk)
